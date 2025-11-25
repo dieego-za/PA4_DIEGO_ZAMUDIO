@@ -1,0 +1,18 @@
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(135deg,#a8c0ff,#3f2b96);
+    display:grid;
+    grid-template-rows:auto auto 1fr auto;
+}
+header, footer{text-align:center;padding:20px;color:white;}
+#banner{text-align:center;margin:20px;}
+.resp{width:100%;height:auto;}
+.contenido{display:flex;gap:20px;padding:20px;}
+.columna{flex:1;background:white;padding:15px;border-radius:10px;}
+
+@keyframes tituloAnim {
+  0%{opacity:0;transform:translateY(-20px);}
+  100%{opacity:1;transform:translateY(0);}
+}
+.titulo-animado{animation:tituloAnim 2s ease-in-out;}
